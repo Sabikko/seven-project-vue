@@ -1,0 +1,18 @@
+:root {
+  --fw-text: 400;
+  --fw-accent-text: 600;
+  --fw-bold: 700;
+  --accent-bgc: #141024;
+  --c-placeholder-text: rgba(40, 41, 68, 0.7);
+  --bgc-tooltip: #fff;
+  --white: #fff;
+  --black-op11: rgba(20, 16, 36, 0.11);
+  --black-op08: rgba(20, 16, 36, 0.08);
+  --black-op20: rgba(20, 16, 36, 0.2);
+  --bx-tooltip: #1410241A;
+  --accent-c-text: #FFFFFF;
+  --c-text: #141024;
+  --dark-red: #D52027;
+  --bgc-input: #F6F6F6;
+  --light-gray: #F9F9F9;
+}
